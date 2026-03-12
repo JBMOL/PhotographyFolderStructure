@@ -32,7 +32,7 @@ BaseDirectory/
 
 Example:
 ```text
-F:\00_Fotogafia\
+C:\Users\username\
     ── 2026
         ── 04_April
             ── 22_April_2026
@@ -64,5 +64,17 @@ It helps organize:
 - Videos (MP4)
 
 This avoids repetitive manual folder creation and keeps projects organized by date.
+
+---
+
+## Default Path
+
+By default the application opens in the user's Documents directory:
+
+```python
+DEFAULT_PATH = Path.home() / "Documents"
+```
+
+This can be modified in `constants.py` if a different default directory is preferred.
 
 ---

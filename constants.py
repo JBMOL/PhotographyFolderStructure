@@ -1,6 +1,9 @@
 from pathlib import Path
 
-DEFAULT_PATH = Path(r"F:\00_Fotogafia\00_FotosVideos\00_SonyA7IV")
+DEFAULT_PATH = Path.home() / "Documents"
+
+if not DEFAULT_PATH.exists():
+    DEFAULT_PATH = Path.home()
 
 MONTHS = {
     1: "01_January",
