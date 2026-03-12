@@ -4,8 +4,6 @@ A lightweight PyQt tool to generate a consistent folder structure for photograph
 
 The application allows the user to select a base directory and a date. Based on this information, it automatically creates a structured hierarchy of folders to organize photos and videos.
 
-The tool also includes a live preview that shows the final structure before creating the folders.
-
 ---
 
 ## Features
@@ -16,9 +14,6 @@ The tool also includes a live preview that shows the final structure before crea
   - ARW
   - JPG
   - MP4
-- Live preview of the resulting folder tree before creation
-- Simple and lightweight PyQt interface
-- Modular code structure with separated logic, constants and UI
 
 ---
 
@@ -26,22 +21,22 @@ The tool also includes a live preview that shows the final structure before crea
 
 The tool generates the following directory structure:
 BaseDirectory/
-└── YEAR
-└── MONTH
-└── DAY
-├── ARW
-├── JPG
-└── MP4
+    ── YEAR
+        ── MONTH
+            ── DAY
+                ── ARW
+                ── JPG
+                ── MP4
 
 
 Example:
 F:\00_Fotogafia\
-└── 2026
-└── 04_April
-└── 22_April_2026
-├── ARW
-├── JPG
-└── MP4
+    ── 2026
+        ── 04_April
+            ── 22_April_2026
+                ── ARW
+                ── JPG
+                ── MP4
 
 
 ---
