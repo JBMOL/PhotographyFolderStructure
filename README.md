@@ -20,6 +20,7 @@ The application allows the user to select a base directory and a date. Based on 
 ## Folder Structure
 
 The tool generates the following directory structure:
+```text
 BaseDirectory/
     ── YEAR
         ── MONTH
@@ -27,9 +28,10 @@ BaseDirectory/
                 ── ARW
                 ── JPG
                 ── MP4
-
+```
 
 Example:
+```text
 F:\00_Fotogafia\
     ── 2026
         ── 04_April
@@ -37,7 +39,7 @@ F:\00_Fotogafia\
                 ── ARW
                 ── JPG
                 ── MP4
-
+```
 
 ---
 
